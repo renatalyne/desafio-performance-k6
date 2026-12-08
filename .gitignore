@@ -1,1 +1,15 @@
-node_modules
+node_modules# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários de revisão
+revisao-projeto.txt
+revisao-readme.txt
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
