@@ -1,0 +1,63 @@
+
+[
+    {
+        "id": 1,
+        "search": "Notebook Pro 15",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 2,
+        "search": "Smartphone X",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 3,
+        "search": "Headphone Wireless",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 4,
+        "search": "Gaming Keyboard",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 5,
+        "search": "Monitor 27",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 6,
+        "search": "Livro JavaScript",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 7,
+        "search": "Cadeira Ergonomica",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 8,
+        "search": "Camera Digital",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 9,
+        "search": "Smart TV 55",
+        "page": 1,
+        "limit": 20
+    },
+    {
+        "id": 10,
+        "search": "Running Shoes",
+        "page": 1,
+        "limit": 20
+    }
+]
