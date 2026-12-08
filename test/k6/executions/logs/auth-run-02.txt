@@ -1,0 +1,100 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: test/k6/tests/auth.test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 40s max duration (incl. graceful stop):
+              * default: 1 looping VUs for 10s (gracefulStop: 30s)
+
+
+running (01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   9% ] 1 VUs  00.9s/10s
+
+running (02.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  19% ] 1 VUs  01.9s/10s
+
+running (03.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  29% ] 1 VUs  02.9s/10s
+
+running (04.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default   [  39% ] 1 VUs  03.9s/10s
+
+running (05.0s), 1/1 VUs, 4 complete and 0 interrupted iterations
+default   [  49% ] 1 VUs  04.9s/10s
+
+running (06.0s), 1/1 VUs, 5 complete and 0 interrupted iterations
+default   [  59% ] 1 VUs  05.9s/10s
+
+running (07.0s), 1/1 VUs, 6 complete and 0 interrupted iterations
+default   [  69% ] 1 VUs  06.9s/10s
+
+running (08.0s), 1/1 VUs, 7 complete and 0 interrupted iterations
+default   [  79% ] 1 VUs  07.9s/10s
+
+running (09.0s), 1/1 VUs, 8 complete and 0 interrupted iterations
+default   [  89% ] 1 VUs  08.9s/10s
+
+running (10.0s), 1/1 VUs, 9 complete and 0 interrupted iterations
+default   [  99% ] 1 VUs  09.9s/10s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_duration{endpoint:auth_me}
+    ✓ 'avg<=400' avg=1.9ms
+
+    http_req_duration{endpoint:login}
+    ✓ 'avg<=400' avg=23.42ms
+
+    http_req_duration{endpoint:register}
+    ✓ 'avg<=400' avg=24.61ms
+
+    http_req_failed
+    ✓ 'rate<=0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 13      1.28844/s
+    checks_succeeded...: 100.00% 13 out of 13
+    checks_failed......: 0.00%   0 out of 13
+
+    ✓ Cadastro realizado com sucesso
+    ✓ Login realizado com sucesso
+    ✓ Token gerado com sucesso
+    ✓ Consulta autenticada com sucesso
+
+    HTTP
+    http_req_duration..............: avg=5.59ms  min=1.05ms  med=2.07ms  max=24.61ms p(90)=21.33ms p(95)=23.95ms
+      { endpoint:auth_me }.........: avg=1.9ms   min=1.05ms  med=2ms     max=2.55ms  p(90)=2.26ms  p(95)=2.4ms  
+      { endpoint:login }...........: avg=23.42ms min=23.42ms med=23.42ms max=23.42ms p(90)=23.42ms p(95)=23.42ms
+      { endpoint:register }........: avg=24.61ms min=24.61ms med=24.61ms max=24.61ms p(90)=24.61ms p(95)=24.61ms
+      { expected_response:true }...: avg=5.59ms  min=1.05ms  med=2.07ms  max=24.61ms p(90)=21.33ms p(95)=23.95ms
+    http_req_failed................: 0.00%  0 out of 12
+    http_reqs......................: 12     1.189329/s
+
+    EXECUTION
+    iteration_duration.............: avg=1s      min=1s      med=1s      max=1s      p(90)=1s      p(95)=1s     
+    iterations.....................: 10     0.991108/s
+    vus............................: 1      min=1       max=1
+    vus_max........................: 1      min=1       max=1
+
+    NETWORK
+    data_received..................: 4.7 kB 464 B/s
+    data_sent......................: 3.0 kB 295 B/s
+
+
+
+
+running (10.1s), 0/1 VUs, 10 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  10s
